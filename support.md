@@ -31,6 +31,6 @@ Servono un iPhone compatibile con Apple Intelligence, attivata in Impostazioni �
 Elimina l'app dall'iPhone; per la copia su iCloud vai in Impostazioni → [il tuo nome] → iCloud → Gestisci spazio → Moneday.
 
 ## Contatti
-Scrivi a [EMAIL DI CONTATTO]: indica modello di iPhone, versione di iOS e cosa è successo. Rispondo di solito entro qualche giorno.
+Scrivi a [marcocinus91@gmail.com](mailto:marcocinus91@gmail.com): indica modello di iPhone, versione di iOS e cosa è successo. Rispondo di solito entro qualche giorno.
 
 [Informativa sulla privacy](privacy.html)

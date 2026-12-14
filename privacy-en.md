@@ -5,7 +5,7 @@ lang: en
 
 # Moneday – Privacy Policy
 
-*Last updated: [PUBLICATION DATE]*
+*Last updated: December 14, 2026*
 
 Moneday is an app for keeping track of your spending. It is built so that your data stays yours: **we do not collect, see or sell any data.**
 
@@ -42,4 +42,4 @@ Moneday is not directed at children under 13 and does not collect anyone's data.
 If this policy changes, the new version will be posted on this page with its update date.
 
 ## Contact
-Moneday is developed by Marco Cinus. Privacy questions: [CONTACT EMAIL].
+Moneday is developed by Marco Cinus. Privacy questions: [marcocinus91@gmail.com](mailto:marcocinus91@gmail.com).

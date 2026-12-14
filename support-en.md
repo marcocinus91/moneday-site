@@ -31,6 +31,6 @@ You need an iPhone that supports Apple Intelligence, with it turned on in Settin
 Delete the app from your iPhone; for the iCloud copy go to Settings → [your name] → iCloud → Manage Storage → Moneday.
 
 ## Contact
-Email [CONTACT EMAIL] with your iPhone model, iOS version and what happened. I usually reply within a few days.
+Email [marcocinus91@gmail.com](mailto:marcocinus91@gmail.com) with your iPhone model, iOS version and what happened. I usually reply within a few days.
 
 [Privacy Policy](privacy-en.html)

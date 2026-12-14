@@ -5,7 +5,7 @@ lang: it
 
 # Moneday – Informativa sulla privacy
 
-*Ultimo aggiornamento: [DATA DI PUBBLICAZIONE]*
+*Ultimo aggiornamento: 14 dicembre 2026*
 
 Moneday è un'app per tenere traccia delle spese. È fatta in modo che i tuoi dati restino tuoi: **noi non raccogliamo, non vediamo e non vendiamo nessun dato.**
 
@@ -42,4 +42,4 @@ Moneday non è rivolta ai minori di 13 anni e non raccoglie dati di nessuno.
 Se questa informativa cambia, la nuova versione sarà pubblicata su questa pagina con la data di aggiornamento.
 
 ## Contatti
-Moneday è sviluppata da Marco Cinus. Per domande sulla privacy: [EMAIL DI CONTATTO].
+Moneday è sviluppata da Marco Cinus. Per domande sulla privacy: [marcocinus91@gmail.com](mailto:marcocinus91@gmail.com).
